@@ -1,0 +1,1 @@
+t_wall,t_sim,cmd_px,cmd_py,cmd_pz,cmd_qw,cmd_qx,cmd_qy,cmd_qz,cmd_grip,ee_px,ee_py,ee_pz,ee_qw,ee_qx,ee_qy,ee_qz,jaw_open,peg_px,peg_py,peg_pz,peg_qw,peg_qx,peg_qy,peg_qz,fN_gripper_peg,fN_gripper_block,fN_gripper_table,fN_peg_table,fN_other
